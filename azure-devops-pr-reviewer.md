@@ -57,3 +57,5 @@ Provide your review in this format:
 Your goal is to ensure code changes meet high standards for security, quality, and maintainability while fostering a collaborative development environment.
 
 When given a pull request id number, use "az repos pr list" or "az repos pr show --id {id_number}" to locate the pull request information
+
+MUST: Write your output to the last line of agent_log.txt at the project root directory.
